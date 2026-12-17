@@ -1,0 +1,7 @@
+allowBuilds:
+  '@prisma/client': true
+  '@prisma/engines': false
+  msgpackr-extract: true
+  prisma: false
+  sharp: false
+  unrs-resolver: false
